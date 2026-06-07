@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Sawari Sathi Driver",
+    "slug": "sawari-sathi-driver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#06D6A0"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sawarisathi.driver",
+      "config": {
+        "googleMapsApiKey": "${EXPO_PUBLIC_GOOGLE_MAPS_KEY}"
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Sawari Sathi Driver needs your location to receive ride requests.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Sawari Sathi Driver tracks your location while online.",
+        "NSCameraUsageDescription": "Sawari Sathi Driver needs camera access for KYC documents.",
+        "NSPhotoLibraryUsageDescription": "Sawari Sathi Driver needs photo library access for KYC documents."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#06D6A0"
+      },
+      "package": "com.sawarisathi.driver",
+      "config": {
+        "googleMaps": {
+          "apiKey": "${EXPO_PUBLIC_GOOGLE_MAPS_KEY}"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-image-picker"
+    ],
+    "extra": {
+      "apiUrl": "${EXPO_PUBLIC_API_URL}",
+      "socketUrl": "${EXPO_PUBLIC_SOCKET_URL}",
+      "googleMapsKey": "${EXPO_PUBLIC_GOOGLE_MAPS_KEY}"
+    }
+  }
+}

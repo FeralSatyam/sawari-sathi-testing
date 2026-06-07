@@ -1,0 +1,40 @@
+{
+  "name": "sawari-sathi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sawari Sathi — intracity bike and scooty ride-sharing platform for students in Kathmandu, Nepal",
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*"
+    ],
+    "nohoist": [
+      "**/react-native",
+      "**/react-native/**",
+      "**/expo",
+      "**/expo/**",
+      "**/expo-modules-core",
+      "**/expo-modules-core/**"
+    ]
+  },
+  "scripts": {
+    "backend": "yarn workspace @sawari-sathi/backend start",
+    "backend:dev": "yarn workspace @sawari-sathi/backend dev",
+    "passenger": "yarn workspace @sawari-sathi/passenger start",
+    "passenger:android": "yarn workspace @sawari-sathi/passenger android",
+    "passenger:ios": "yarn workspace @sawari-sathi/passenger ios",
+    "driver": "yarn workspace @sawari-sathi/driver start",
+    "driver:android": "yarn workspace @sawari-sathi/driver android",
+    "driver:ios": "yarn workspace @sawari-sathi/driver ios",
+    "install:all": "yarn install",
+    "doctor:passenger": "yarn workspace @sawari-sathi/passenger doctor",
+    "doctor:driver": "yarn workspace @sawari-sathi/driver doctor"
+  },
+  "engines": {
+    "node": ">=20.19.0",
+    "yarn": ">=1.22.0"
+  },
+  "packageManager": "yarn@1.22.22",
+  "author": "Sawari Sathi Team",
+  "license": "UNLICENSED"
+}

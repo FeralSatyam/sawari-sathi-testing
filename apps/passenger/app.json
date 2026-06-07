@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Sawari Sathi",
+    "slug": "sawari-sathi-passenger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B6B"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sawarisathi.passenger",
+      "config": {
+        "googleMapsApiKey": "${EXPO_PUBLIC_GOOGLE_MAPS_KEY}"
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Sawari Sathi needs your location to find nearby rides.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Sawari Sathi tracks your ride for safety.",
+        "NSCameraUsageDescription": "Sawari Sathi needs camera access for profile photos.",
+        "NSPhotoLibraryUsageDescription": "Sawari Sathi needs photo library access for profile photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF6B6B"
+      },
+      "package": "com.sawarisathi.passenger",
+      "config": {
+        "googleMaps": {
+          "apiKey": "${EXPO_PUBLIC_GOOGLE_MAPS_KEY}"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-image-picker"
+    ],
+    "extra": {
+      "apiUrl": "${EXPO_PUBLIC_API_URL}",
+      "socketUrl": "${EXPO_PUBLIC_SOCKET_URL}",
+      "googleMapsKey": "${EXPO_PUBLIC_GOOGLE_MAPS_KEY}"
+    }
+  }
+}

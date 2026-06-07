@@ -1,0 +1,14 @@
+{
+  "name": "@sawari-sathi/shared-ui",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "dependencies": {
+    "@sawari-sathi/shared-utils": "1.0.0",
+    "react-native-reanimated": "~4.1.1"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}
